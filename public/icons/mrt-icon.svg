@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="MRT-6 Helper">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00945D" />
+      <stop offset="100%" stop-color="#005F3C" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <!-- Stylized transit line -->
+  <line x1="256" y1="74" x2="256" y2="438" stroke="rgba(255,255,255,0.22)" stroke-width="26" stroke-linecap="round" />
+  <!-- Metro train front icon -->
+  <rect x="136" y="106" width="240" height="248" rx="52" fill="#FFFFFF" />
+  <rect x="166" y="148" width="180" height="92" rx="22" fill="#0B1F17" />
+  <rect x="178" y="160" width="156" height="68" rx="14" fill="#17382B" />
+  <!-- Headlights -->
+  <circle cx="190" cy="296" r="18" fill="#007A4D" />
+  <circle cx="322" cy="296" r="18" fill="#007A4D" />
+  <!-- Center emblem bar -->
+  <rect x="222" y="286" width="68" height="20" rx="10" fill="#D92D20" />
+  <!-- Rails -->
+  <path d="M192 368 L156 426 M320 368 L356 426" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" />
+  <line x1="176" y1="400" x2="336" y2="400" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" />
+  <!-- M6 badge -->
+  <circle cx="394" cy="118" r="54" fill="#D92D20" stroke="#FFFFFF" stroke-width="10" />
+  <text x="394" y="133" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="44">6</text>
+</svg>
